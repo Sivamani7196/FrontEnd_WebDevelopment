@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nukapothula Sivamani — Portfolio</title>
+
+    <!-- Professional fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Roboto+Slab:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description"
+        content="Nukapothula Sivamani — M.Tech Integrated CES. Portfolio: resume, projects, and contact." />
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <img src="../4.3 HTML Porfolio Project/assets/images/Profile.jpg" alt="Portrait of Nukapothula Sivamani" class="brand__avatar">
+                <div>
+                    <h1 class="brand__name">Nukapothula Sivamani</h1>
+                    <p class="brand__subtitle">M.Tech Integrated CES — Frontend & Data Enthusiast</p>
+                </div>
+            </div>
+
+            <nav class="main-nav" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section id="hero" class="hero" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-left">
+                    <h2 id="hero-title">Hello — I'm <span class="accent">Sivamani</span></h2>
+                    <p class="lead">
+                        I am a M.Tech Integrated CES candidate at VIT-AP University with a passion for frontend design,
+                        backend systems,
+                        and building full-stack web applications. I enjoy solving problems, reading, and puzzles.
+                    </p>
+
+                    <ul class="hero-meta" aria-hidden="false">
+                        <li><strong>University:</strong> VIT-AP University, Amaravati</li>
+                        <li><strong>Reg. No:</strong> 22MIC7196</li>
+                        <li><strong>CGPA:</strong> 9.15</li>
+                    </ul>
+
+                    <p>
+                        <a class="btn-primary" href="#resume">View Resume</a>
+                        <a class="btn-outline" href="#projects">See Projects</a>
+                    </p>
+                </div>
+                <div class="hero-right" aria-hidden="true">
+                    <img src="hero-illustration.png" alt="Stylized laptop and code illustration" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume -->
+        <section id="resume" class="section resume" aria-labelledby="resume-title">
+            <div class="container">
+                <h2 id="resume-title" class="section-title">Resume</h2>
+
+                <div class="resume-grid">
+                    <article class="resume-card" aria-labelledby="edu-title">
+                        <h3 id="edu-title">Education</h3>
+                        <ul>
+                            <li><strong>M.Tech Integrated CES</strong> — VIT-AP University, Amaravati (Present)</li>
+                            <li><strong>Bachelor / Other</strong> — (Add details here)</li>
+                        </ul>
+
+                        <h3>Relevant Projects</h3>
+                        <ul>
+                            <li><a href="capstone1/index.html">Capstone Project 1</a> — (link to your capstone project)
+                            </li>
+                            <li><a href="#projects">UPI Fraud Detection (research)</a></li>
+                        </ul>
+                    </article>
+
+                    <aside class="resume-card" aria-labelledby="skills-title">
+                        <h3 id="skills-title">Skills & Tools</h3>
+                        <ul class="skills" aria-label="Primary skills">
+                            <li>Front-end design with Angular</li>
+                            <li>Backend with Java Spring Boot &amp; MySQL</li>
+                            <li>Full-stack Web Development</li>
+                        </ul>
+
+                        <h4>Tools</h4>
+                        <ul>
+                            <li>VS Code, Git, MySQL Workbench</li>
+                            <li>Spring Boot, Node.js</li>
+                            <li>Python, NetworkX (for research)</li>
+                        </ul>
+
+                        <h3>Achievements</h3>
+                        <p>
+                            <strong>Research paper:</strong>
+                            “A Constrained-aware framework and attack model for the UPI fraud detection”
+                        </p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section projects" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 id="projects-title" class="section-title">Selected Projects</h2>
+
+                <div class="projects-grid">
+                    <article class="project">
+                        <img src="../3.3 Image Elements/goal1.png" alt="Screenshot of Expense Forecast Wizard dashboard"
+                            class="project__img">
+                        <div class="project__body">
+                            <h4>Expense Budget Tracker with AI Forecasting</h4>
+                            <p>A smart expense tracker that predicts future spending and helps plan budgets using a
+                                regression forecasting model.</p>
+                            <p class="muted">Technologies: HTML/CSS, Spring Boot (or PHP), Python (regression), MySQL
+                            </p>
+                            <a class="project__link" href="https://github.com/Sivamani7196/expense-forecast-wizard.git"
+                                target="_blank" rel="noopener">View repo</a>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <img src="../11.0 Bootstrap Intro/goal.png" alt="Screenshot of MusicHUB application" class="project__img">
+                        <div class="project__body">
+                            <h4>MusicHUB</h4>
+                            <p>A music platform built with Spring Boot and MySQL — backend services, playlists, and
+                                simple web frontend.</p>
+                            <p class="muted">Technologies: Java Spring Boot, MySQL, Thymeleaf / REST APIs</p>
+                            <a class="project__link" href="#" rel="noopener">Project details</a>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <img src="../10.3 Mondrian Project/goal.png" alt="Diagram for UPI fraud detection research" class="project__img">
+                        <div class="project__body">
+                            <h4>UPI Fraud Detection (Research)</h4>
+                            <p>Research focused on a constrained-aware framework and an attack model to detect
+                                fraudulent UPI transactions.</p>
+                            <p class="muted">Technologies: Graph ML, Network analysis, Python</p>
+                            <a class="project__link" href="#" rel="noopener">Read paper / repo</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section about" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <p>
+                        I enjoy reading books, solving puzzles, and listening to music. My background bridges frontend
+                        engineering and backend systems,
+                        with a current focus on research in fraud detection and building full-stack applications.
+                    </p>
+
+                    <dl class="about-details">
+                        <dt>Native place</dt>
+                        <dd>Vijayawada</dd>
+
+                        <dt>Hobbies</dt>
+                        <dd>Reading, puzzles, music</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="section-title">Contact Me</h2>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3>Get in touch</h3>
+                        <p>If you'd like to collaborate, discuss research, or offer opportunities, feel free to reach
+                            out.</p>
+                        <ul class="contact-info">
+                            <li><strong>Email:</strong> <a
+                                    href="mailto:sivamanin2004@gmail.com">sivamanin2004@gmail.com</a></li>
+                            <li><strong>Phone:</strong> +91-8179692797</li>
+                            <li><strong>Location:</strong> Amaravati, Andhra Pradesh, India</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Quick links</h3>
+                        <ul>
+                            <li><a href="https://github.com/Sivamani7196" target="_blank" rel="noopener">GitHub</a></li>
+                            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+                            <li><a href="#resume">Download PDF Resume (add link)</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year">2025</span> Nukapothula Sivamani — All rights reserved.</p>
+            <p class="muted">Designed with semantic HTML &amp; responsive CSS — No JavaScript.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
